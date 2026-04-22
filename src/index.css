@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* FIX TEXT IN TABLES + INPUTS */
+table {
+  color: inherit;
+}
+
+th, td {
+  color: inherit;
+}
+
+input, select {
+  color: inherit;
+}
+
+/* better transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
